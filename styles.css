@@ -1,0 +1,23 @@
+body {
+  font-family: "Microsoft JhengHei", sans-serif;
+  line-height: 1.7;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #8a553d 0%, #c915158e 100%);
+}
+
+.profile-photo {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border: 6px solid rgb(54, 118, 155);
+}
+
+.card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
